@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#4a101c">
+<title>یلدای طالبی | نمایندگی بیمه شخص ثالث طالبی</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+:root{--wine:#4a101c;--red:#7b1e2c;--gold:#d8b56d;--cream:#fff8eb;--green:#183e32;--ink:#35252a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 12% 8%,#6a1c2a 0,transparent 28%),linear-gradient(145deg,#260b13,#4a101c 55%,#17372e);color:var(--cream);font-family:Vazirmatn,Tahoma,sans-serif;min-height:100vh}
+.wrap{width:min(920px,92%);margin:auto;padding:24px 0 46px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-weight:800;font-size:14px;letter-spacing:-.3px}.pill{border:1px solid #d8b56d88;color:#f1dcae;border-radius:30px;padding:7px 13px;font-size:12px}
+.hero{text-align:center;padding:45px 12px 25px}.eyebrow{color:#e9cc8c;font-size:13px;letter-spacing:1px}.hero h1{font-size:clamp(29px,7vw,54px);line-height:1.45;margin:12px 0;color:#fff3d9}.hero p{color:#ead9ce;line-height:2;margin:0 auto;max-width:590px}.ornament{font-size:54px;filter:drop-shadow(0 8px 18px #0006);margin:15px 0 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:25px}.panel{background:linear-gradient(145deg,#fff9ef,#f2e5d1);color:var(--ink);border:1px solid #e4c98e;border-radius:24px;padding:24px;box-shadow:0 16px 45px #16070b55}.panel h2{margin:0 0 8px;color:var(--wine);font-size:21px}.muted{color:#78666a;font-size:13px;line-height:1.9}.btn{border:0;border-radius:13px;padding:13px 18px;font:700 14px Vazirmatn;cursor:pointer;transition:.2s}.btn:active{transform:scale(.98)}.primary{background:var(--wine);color:#fff8eb}.gold{background:linear-gradient(135deg,#e7ca87,#bd9147);color:#3d1b19}.full{width:100%;margin-top:16px}.poem{background:#fffdf8;border-right:3px solid var(--gold);padding:15px;border-radius:12px;margin-top:15px;line-height:2.2;white-space:pre-line;font-weight:600;color:#4a2530}.meaning{font-size:13px;line-height:2;color:#6d5b5e;margin:12px 0 0}.gift{grid-column:1/-1;text-align:center;background:linear-gradient(135deg,#fff8e8,#ead7b2)}.percent{font-size:clamp(48px,11vw,76px);font-weight:800;line-height:1.25;color:var(--red);margin:8px}.code{display:inline-flex;align-items:center;gap:10px;direction:ltr;background:#fff;border:1px dashed #a67c3b;border-radius:12px;padding:10px 18px;font-weight:800;letter-spacing:2px;font-size:21px;color:#5a1722;margin-top:12px}.small{font-size:12px;color:#796b61;line-height:1.9;margin-top:12px}.contact{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.contact a{flex:1;text-decoration:none;text-align:center}.social{margin-top:22px;text-align:center;color:#e8d7c9;font-size:13px;line-height:2}.social a{color:#f0d391;text-decoration:none;margin:0 7px}.footer{text-align:center;color:#d9c5b6;font-size:12px;margin-top:26px;line-height:2}.spark{color:var(--gold)}@media(max-width:650px){.grid{grid-template-columns:1fr}.gift{grid-column:auto}.hero{padding-top:35px}.panel{padding:20px}.top{align-items:flex-start}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="top"><div class="brand">نمایندگی بیمه شخص ثالث طالبی</div><div class="pill">جشنواره یلدایی ✦</div></header>
+<section class="hero">
+<div class="eyebrow">به بلندای یلدا، به گرمای مهر</div>
+<div class="ornament" aria-hidden="true">🍉 ❤️ 🍎</div>
+<h1>یلداتون مبارک</h1>
+<p>امیدواریم بلندترین شب سال، آغاز روزهایی روشن، دلی آرام و لحظه‌هایی سرشار از سلامتی و برکت برای شما و عزیزانتان باشد.</p>
+</section>
+<section class="grid">
+<article class="panel">
+<h2>🍃 فال حافظ</h2>
+<p class="muted">چشم‌هاتون رو ببندید، نیت کنید و با یک کلیک فال یلدایی‌تون رو بگیرید.</p>
+<button class="btn primary full" id="draw">نیت کردم؛ فال من رو بگیر</button>
+<div id="result" hidden aria-live="polite">
+<div class="poem" id="verse"></div>
+<p class="meaning" id="meaning"></p>
+<button class="btn gold full" id="again">یک فال دیگه می‌خوام</button>
+</div>
+</article>
+<article class="panel">
+<h2>🎁 هدیه یلدایی شما</h2>
+<div class="percent">۱۰٪</div>
+<strong>تخفیف خرید نقدی بیمه شخص ثالث</strong>
+<p class="muted">این هدیه رو با کد زیر دریافت کنید.</p>
+<div class="code"><span>YALDA</span></div>
+<button class="btn gold full" id="copy">کپی کد تخفیف</button>
+<p class="small">اعتبار هدیه: به مدت یک هفته از آغاز کمپین یلدایی. استفاده از تخفیف پس از هماهنگی و تأیید نمایندگی.</p>
+</article>
+<article class="panel gift">
+<h2>برای آرامش خاطر در مسیر زندگی</h2>
+<p class="muted">برای دریافت راهنمایی و استفاده از هدیه یلدایی، با ما در تماس باشید.</p>
+<div class="contact">
+<a class="btn primary" href="tel:09132093899">تماس با نمایندگی · 09132093899</a>
+<a class="btn gold" href="https://wa.me/989132093899" target="_blank" rel="noopener">پیام در واتساپ</a>
+</div>
+</article>
+</section>
+<div class="social">
+ما رو در اینستاگرام دنبال کنید:
+<br><a href="https://instagram.com/z.talebi65_kh" target="_blank" rel="noopener">@z.talebi65_kh</a>
+<span class="spark">✦</span>
+<a href="https://instagram.com/bimehyar_talebi" target="_blank" rel="noopener">@bimehyar_talebi</a>
+</div>
+<footer class="footer">با مهر، از طرف <strong>نمایندگی بیمه شخص ثالث طالبی</strong><br>شب یلداتون مبارک <span class="spark">♥</span></footer>
+</main>
+<script>
+const fortunes=[
+{v:"یوسفِ گم‌گشته بازآید به کنعان، غم مخور\nکلبهٔ احزان شود روزی گلستان، غم مخور",m:"این فال نویدبخش امید و گشایش است. اگر این روزها منتظر خبری یا نتیجه‌ای هستید، ناامید نشوید؛ با صبر و نگاه روشن، راه بهتر پیدا می‌شود."},
+{v:"رسید مژده که ایام غم نخواهد ماند\nچنان نماند و چنین نیز هم نخواهد ماند",m:"هیچ حال و روزی همیشگی نیست. سختی‌ها می‌گذرند و روزهای تازه از راه می‌رسند؛ دل‌تان را به امید و تلاش گرم نگه دارید."},
+{v:"دوش وقت سحر از غصه نجاتم دادند\nو اندر آن ظلمت شب آب حیاتم دادند",m:"نشانه‌ای از رهایی و روشن‌شدن مسیر است. شاید پاسخ یا فرصتی خوب در زمانی برسد که انتظارش را ندارید."},
+{v:"الا یا ایها الساقی ادر کاساً و ناولها\nکه عشق آسان نمود اول ولی افتاد مشکل‌ها",m:"برای رسیدن به خواسته‌ها باید با حوصله و واقع‌بینی پیش بروید. از دشواری‌های مسیر نترسید و قدم‌ها را سنجیده بردارید."},
+{v:"بهار می‌رسد و گل به بار می‌آید\nاگرچه راه زمستان دراز می‌نماید",m:"این بیت، برداشت شاعرانه‌ای برای فال شماست: پس از دوره‌های دشوار، فرصت تازه‌ای برای رشد و شادی می‌تواند پدیدار شود."},
+{v:"دلا دیدی که آن فرزانه فرزند\nچه دید اندر خم این طاق رنگین",m:"به تغییرات زندگی با آرامش نگاه کنید. هر اتفاقی درسی دارد؛ عجله نکنید و برای تصمیم‌های مهم، همه جوانب را بسنجید."},
+{v:"منم که شهرهٔ شهرم به عشق ورزیدن\nمنم که دیده نیالوده‌ام به بد دیدن",m:"مهربانی و خوش‌بینی را حفظ کنید، اما مرزهای خودتان را هم بشناسید. نیت پاک وقتی با خرد همراه شود، ارزشمندتر است."},
+{v:"صبا به لطف بگو آن غزال رعنا را\nکه سر به کوه و بیابان تو داده‌ای ما را",m:"اگر دلتنگ یا چشم‌انتظار هستید، با گفت‌وگویی صادقانه و آرامش می‌توانید از ابهام کم کنید. امید را با عمل همراه کنید."},
+{v:"خوشا دلی که مدام از پی نظر نرود\nبه هر درش که بخوانند بی‌خبر نرود",m:"این فال به شما یادآوری می‌کند که برای انتخاب مسیر، به ارزش‌ها و هدف‌های خود وفادار بمانید و با هر حرفی از تصمیم درست دور نشوید."},
+{v:"درخت دوستی بنشان که کام دل به بار آرد\nنهال دشمنی برکن که رنج بی‌شمار آرد",m:"زمان خوبی برای مهرورزی، آشتی و محکم‌کردن رابطه‌های ارزشمند است. با محبت و گذشت، فضای زندگی را دلنشین‌تر کنید."},
+{v:"هرگز نمیرد آن که دلش زنده شد به عشق\nثبت است بر جریدهٔ عالم دوام ما",m:"آنچه با عشق و نیکی انجام می‌دهید ماندگار است. به کارهای ارزشمند ادامه دهید و از اثر خوب حضورتان غافل نشوید."},
+{v:"عیب رندان مکن ای زاهد پاکیزه‌سرشت\nکه گناه دگران بر تو نخواهند نوشت",m:"با خودتان و دیگران مهربان‌تر باشید. قضاوت شتاب‌زده را کنار بگذارید و برای بهترشدن، از تجربه‌ها درس بگیرید."}
+];
+let used=[];
+function draw(){if(used.length===fortunes.length)used=[];let available=fortunes.map((_,i)=>i).filter(i=>!used.includes(i));let n=available[Math.floor(Math.random()*available.length)];used.push(n);document.getElementById('verse').textContent=fortunes[n].v;document.getElementById('meaning').textContent='تعبیر فال: '+fortunes[n].m;document.getElementById('result').hidden=false;document.getElementById('result').scrollIntoView({behavior:'smooth',block:'nearest'});}
+document.getElementById('draw').addEventListener('click',draw);document.getElementById('again').addEventListener('click',draw);
+document.getElementById('copy').addEventListener('click',async()=>{const b=document.getElementById('copy');try{await navigator.clipboard.writeText('YALDA');b.textContent='کد YALDA کپی شد ✓';}catch(e){b.textContent='کد تخفیف: YALDA';}});
+</script>
+</body></html>
