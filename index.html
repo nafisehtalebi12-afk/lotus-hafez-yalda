@@ -54,7 +54,7 @@ h1{font-size:clamp(27px,5.4vw,39px);color:#682b3a;margin-top:4px}
 <header><div class="brand-en" style="font-size:15px;letter-spacing:5px">LOTUS CURTAIN</div><div class="brand">پرده لوتوس</div></header>
 <div class="rule">✧ ❈ ✧</div>
 <div class="rule">YALDA NIGHT • 1405</div><h1>فال حافظ شب یلدا</h1>
-<img class="art" src="https://newsmedia.tasnimnews.ir/Tasnim/Uploaded/Image/1404/09/30/1404093014293021435109674.jpg" alt="دیوان حافظ، انار و شمع در چیدمان شب یلدا" loading="eager">
+<img class="art" src="./Screenshot_20261221_131458_ChatGPT.jpg" alt="تصویر شب یلدا" loading="eager">
 <p class="hint">نیت کن... دلت را به حافظ بسپار و فال امشبت را بگیر.</p>
 <button class="cta" id="draw" type="button">🍉 گرفتن فال حافظ</button>
 <section class="result" id="result" aria-live="polite"><p class="result-label">✦ غزلِ فالِ شما ✦</p><div class="poem" id="poem"></div><div class="meaning"><b>تعبیر فال شما</b><div id="meaningText"></div></div><button class="again" id="again" type="button">گرفتن فال دیگر</button></section>
@@ -69,6 +69,6 @@ const fortunes=[
 {poem:"منم که شهرهٔ شهرم به عشق ورزیدن\nمنم که دیده نیالوده‌ام به بد دیدن\nوفا کنیم و ملامت کشیم و خوش باشیم\nکه در طریقتِ ما کافری‌ست رنجیدن",meaning:"محبت و وفاداری ارزشمندند، اما آرامش خودت را هم حفظ کن. با مهربانی و گفت‌وگوی روشن، دلخوری‌ها را کم‌رنگ کن."},
 {poem:"بر سرِ آنم که گر ز دست برآید\nدست به کاری زنم که غصه سرآید\nخلوتِ دل نیست جایِ صحبتِ اضداد\nدیو چو بیرون رود فرشته درآید",meaning:"زمان تغییر و کنار گذاشتن نگرانی‌های بی‌فایده فرا رسیده است. با یک تصمیم سنجیده می‌توانی راه تازه‌ای باز کنی."}
 ];
-let previous=-1;function draw(){let n=Math.floor(Math.random()*fortunes.length);if(n===previous)n=(n+1)%fortunes.length;previous=n;document.getElementById('poem').textContent=fortunes[n].poem;document.getElementById('meaningText').textContent=fortunes[n].meaning;const r=document.getElementById('result');r.classList.remove('show');void r.offsetWidth;r.classList.add('show');r.scrollIntoView({behavior:'smooth',block:'nearest'});}
+let previous=-1;function draw(){let n=Math.floor(Math.random()*fortunes.length);if(n===previous)n=(n+1)%fortunes.length;previous=n;تdocument.getElementById('poem').textContent=fortunes[n].poem;document.getElementById('meaningText').textContent=fortunes[n].meaning;const r=document.getElementById('result');r.classList.remove('show');void r.offsetWidth;r.classList.add('show');r.scrollIntoView({behavior:'smooth',block:'nearest'});}
 document.getElementById('draw').addEventListener('click',draw);document.getElementById('again').addEventListener('click',draw);
 </script></body></html>
