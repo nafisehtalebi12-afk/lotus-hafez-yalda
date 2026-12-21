@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f0e5">
+<title>فال حافظ شب یلدا ۱۴۰۵ | پرده لوتوس</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+:root{--cream:#f8f2e8;--paper:#fffaf1;--gold:#b58a4a;--gold2:#ddc18d;--wine:#762f3c;--ink:#46372f;--muted:#8b796b}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:'Vazirmatn',Tahoma,sans-serif;color:var(--ink);background:radial-gradient(ellipse at 50% 0%,#fffdf7 0%,var(--cream) 58%,#eee1ce 100%);display:flex;align-items:center;justify-content:center;padding:26px 15px}
+.wrap{width:min(100%,650px);position:relative}.card{background:rgba(255,250,241,.91);border:1px solid #d8c29e;border-radius:28px;padding:30px 24px 25px;text-align:center;box-shadow:0 18px 55px #60452b18;position:relative;overflow:hidden}.card:before{content:"";position:absolute;inset:9px;border:1px solid #e8d9bf;border-radius:21px;pointer-events:none}
+.brand{position:relative;color:var(--wine);font-weight:700;font-size:18px;letter-spacing:.2px}.brand small{display:block;color:var(--gold);font-size:10px;letter-spacing:4px;direction:ltr;margin-top:1px}
+.ornament{color:var(--gold);font-size:17px;margin:17px 0 10px;letter-spacing:7px}
+h1{font-size:clamp(23px,5vw,32px);line-height:1.6;color:var(--wine);margin:0 0 5px;font-weight:700}.subtitle{font-size:13px;color:var(--muted);margin:0}
+.scene{margin:22px auto 18px;max-width:380px;height:176px;border-radius:20px;background:linear-gradient(145deg,#f3e5cd,#ead6b9);display:flex;align-items:center;justify-content:center;gap:15px;position:relative;overflow:hidden;border:1px solid #e1cda9}
+.scene:before,.scene:after{content:"✦";position:absolute;color:#c39b61;font-size:18px;opacity:.65}.scene:before{top:17px;right:25px}.scene:after{bottom:15px;left:28px}
+.book{font-size:75px;filter:drop-shadow(0 8px 7px #68472b22)}.pomegranate{font-size:67px;filter:drop-shadow(0 8px 7px #68472b22)}.candle{font-size:42px;align-self:flex-end;margin-bottom:24px}
+.intro{font-size:14px;line-height:2;color:#78685b;margin:0 auto 18px;max-width:440px}
+button{font-family:inherit;border:0;cursor:pointer;background:linear-gradient(135deg,#8a3c49,#672b38);color:#fff8ed;padding:14px 30px;border-radius:999px;font-size:16px;font-weight:600;box-shadow:0 7px 18px #762f3c30;transition:transform .2s,box-shadow .2s}
+button:hover{transform:translateY(-2px);box-shadow:0 10px 22px #762f3c38}button:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.result{display:none;margin:24px auto 0;padding:22px 18px;background:#fffdf8;border:1px solid #e4d3b5;border-radius:18px;animation:appear .45s ease}.result.show{display:block}@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.result h2{font-size:18px;color:var(--gold);margin:0 0 13px}.poem{white-space:pre-line;font-size:17px;line-height:2.25;color:var(--wine);font-weight:500}.interpret{border-top:1px solid #eee2cf;margin-top:17px;padding-top:14px;text-align:right;font-size:14px;line-height:2.1;color:#65564b}.interpret b{color:var(--gold)}
+.again{margin-top:16px;background:transparent;color:var(--wine);border:1px solid #c9a978;box-shadow:none;padding:9px 20px;font-size:13px}.again:hover{background:#f8f0e3;box-shadow:none}
+.footer{margin:25px auto 0;padding-top:18px;border-top:1px solid #e6d7bf;color:#756456;font-size:13px;line-height:2.15;max-width:460px}.footer strong{display:block;color:var(--wine);font-size:15px;margin-bottom:3px}.signature{color:var(--gold);font-size:11px;direction:ltr;letter-spacing:2px;margin-top:8px}
+@media(max-width:420px){.card{padding:25px 17px 21px}.scene{height:150px}.book{font-size:65px}.pomegranate{font-size:58px}.poem{font-size:15px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<section class="card">
+  <div class="brand">پرده لوتوس<small>LOTUS CURTAIN</small></div>
+  <div class="ornament">✧ ❈ ✧</div>
+  <h1>فال حافظ شب یلدا ۱۴۰۵</h1>
+  <p class="subtitle">شبی به بلندای عشق، به روشنی امید</p>
+  <div class="scene" aria-label="کتاب شعر، انار و شمع">
+    <span class="candle">🕯️</span><span class="book">📖</span><span class="pomegranate">🍎</span>
+  </div>
+  <p class="intro">نیت کن… دلت را به حافظ بسپار و برای گرفتن فال، دکمه را لمس کن.</p>
+  <button id="draw" type="button">🍉 گرفتن فال حافظ</button>
+  <section class="result" id="result" aria-live="polite">
+    <h2>✨ فال حافظ شما ✨</h2>
+    <div class="poem" id="poem"></div>
+    <div class="interpret"><b>تعبیر فال:</b><div id="meaning"></div></div>
+    <button class="again" id="again" type="button">گرفتن فال دوباره</button>
+  </section>
+  <footer class="footer">
+    <strong>یلداتون پر از عشق و آرامش ❤️</strong>
+    از طرف خانوادهٔ پرده لوتوس، آرزو می‌کنیم<br>
+    بلندترین شب سال، آغاز روزهایی روشن، دلی آرام<br>
+    و خانه‌ای سرشار از مهر و برکت برایتان باشد.
+    <div class="signature">WITH LOVE · LOTUS CURTAIN</div>
+  </footer>
+</section>
+</main>
+<script>
+const fortunes = [
+{poem:"یوسفِ گمگشته بازآید به کنعان، غم مخور\nکلبهٔ احزان شود روزی گلستان، غم مخور\nای دلِ غمدیده حالت بِه شود، دل بد مکن\nوین سرِ شوریده بازآید به سامان، غم مخور",meaning:"دوران سختی ماندگار نیست. به گشایش و بازگشت آرامش امیدوار باش؛ خبری خوش یا فرصتی تازه می‌تواند در راه باشد."},
+{poem:"رسید مژده که ایامِ غم نخواهد ماند\nچنان نماند و چنین نیز هم نخواهد ماند\nمن ار چه در نظرِ یار خاکسار شدم\nرقیب نیز چنین محترم نخواهد ماند",meaning:"غم و نگرانی گذراست. به خودت و مسیرت اعتماد کن؛ شرایط تغییر می‌کند و روزهای روشن‌تری پیش رو خواهی داشت."},
+{poem:"دوش وقتِ سحر از غصه نجاتم دادند\nوَندر آن ظلمتِ شب آبِ حیاتم دادند\nبیخود از شعشعهٔ پرتوِ ذاتم کردند\nباده از جامِ تجلّیِ صفاتم دادند",meaning:"پس از دوره‌ای از سردرگمی، روشنایی و آرامش نزدیک است. با امید و نگاهی تازه، فرصت‌های پیش رو را ببین."},
+{poem:"بهارِ عمرِ تو ای گل، مگر خزان دارد؟\nکه روزگارِ تو پیوسته بویِ جان دارد\nمرا ز صحبتِ اهلِ جهان ملالت نیست\nکه هر چه هست ز لطفِ تو رنگ و جان دارد",meaning:"قدر لحظه‌های خوب و آدم‌های ارزشمند زندگی‌ات را بدان. مهربانی و نگاه مثبت، برکت بیشتری به روزهایت می‌آورد."},
+{poem:"دلا بسوز که سوزِ تو کارها بکند\nنیازِ نیم‌شبی دفعِ صد بلا بکند\nعتابِ یارِ پری‌چهره عاشقانه بکش\nکه یک کرشمه تلافیِ صد جفا بکند",meaning:"برای خواسته‌ای که از دل می‌خواهی، صبور و پیگیر بمان. صداقت و تلاش آرام و پیوسته، راه را هموارتر می‌کند."},
+{poem:"حالیا مصلحتِ وقت در آن می‌بینم\nکه کشم رخت به میخانه و خوش بنشینم\nدلِ غمدیدهٔ ما را که خدا یارِ تو باد\nبه دعایی ز سرِ صدق، دوا می‌بینم",meaning:"گاهی بهترین کار این است که کمی از فشارها فاصله بگیری و با آرامش تصمیم بگیری. عجله نکن؛ حال دلت را دریاب."},
+{poem:"منم که شهرهٔ شهرم به عشق ورزیدن\nمنم که دیده نیالوده‌ام به بد دیدن\nوفا کنیم و ملامت کشیم و خوش باشیم\nکه در طریقتِ ما کافری‌ست رنجیدن",meaning:"محبت و وفاداری ارزشمندند، اما آرامش خودت را هم حفظ کن. با مهربانی و گفت‌وگوی روشن، دلخوری‌ها را کم‌رنگ کن."},
+{poem:"بر سرِ آنم که گر ز دست برآید\nدست به کاری زنم که غصه سرآید\nخلوتِ دل نیست جایِ صحبتِ اضداد\nدیو چو بیرون رود فرشته درآید",meaning:"زمان تغییر و کنار گذاشتن نگرانی‌های بی‌فایده فرا رسیده است. با یک تصمیم سنجیده می‌توانی راه تازه‌ای باز کنی."}
+];
+let lastIndex=-1;
+function drawFortune(){
+ let index=Math.floor(Math.random()*fortunes.length);
+ if(fortunes.length>1 && index===lastIndex) index=(index+1+Math.floor(Math.random()*(fortunes.length-1)))%fortunes.length;
+ lastIndex=index;
+ document.getElementById('poem').textContent=fortunes[index].poem;
+ document.getElementById('meaning').textContent=fortunes[index].meaning;
+ const result=document.getElementById('result');result.classList.remove('show');void result.offsetWidth;result.classList.add('show');
+ result.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+document.getElementById('draw').addEventListener('click',drawFortune);
+document.getElementById('again').addEventListener('click',drawFortune);
+</script>
+</body>
+</html>
