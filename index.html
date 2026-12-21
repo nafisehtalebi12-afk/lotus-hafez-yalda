@@ -91,6 +91,6 @@ const fortunes=[
 {poem:"صبح است ساقیا قدحی پرشراب کن\nدور فلک درنگ ندارد شتاب کن",meaning:"فرصت امروز را دریاب و کارهای مهم را بی‌دلیل عقب نینداز. با انرژی و برنامه‌ریزی، قدم اول را همین حالا بردار."}
 
 ];
-let previous=-1;function draw(){let n=Math.floor(Math.random()*fortunes.length);if(n===previous)n=(n+1)%fortunes.length;previous=n;تdocument.getElementById('poem').textContent=fortunes[n].poem;document.getElementById('meaningText').textContent=fortunes[n].meaning;const r=document.getElementById('result');r.classList.remove('show');void r.offsetWidth;r.classList.add('show');r.scrollIntoView({behavior:'smooth',block:'nearest'});}
+let previous=-1;function draw(){let n=Math.floor(Math.random()*fortunes.length);if(n===previous)n=(n+1)%fortunes.length;previous=n;document.getElementById('poem').textContent=fortunes[n].poem;document.getElementById('meaningText').textContent=fortunes[n].meaning;const r=document.getElementById('result');r.classList.remove('show');void r.offsetWidth;r.classList.add('show');r.scrollIntoView({behavior:'smooth',block:'nearest'});}
 document.getElementById('draw').addEventListener('click',draw);document.getElementById('again').addEventListener('click',draw);
 </script></body></html>
